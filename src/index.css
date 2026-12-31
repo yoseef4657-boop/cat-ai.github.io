@@ -1,0 +1,149 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Readex Pro", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color-scheme: dark;
+    background-color: #141416;
+    color: #f5f5f5;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, code, pre {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.onyx-markdown p {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.75;
+}
+
+.onyx-markdown p:first-child {
+  margin-top: 0;
+}
+
+.onyx-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.onyx-markdown ul,
+.onyx-markdown ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding-inline-start: 1.35rem;
+}
+
+.onyx-markdown ul {
+  list-style-type: disc;
+}
+
+.onyx-markdown ol {
+  list-style-type: decimal;
+}
+
+.onyx-markdown li {
+  margin-top: 0.25rem;
+  line-height: 1.7;
+}
+
+.onyx-markdown h1,
+.onyx-markdown h2,
+.onyx-markdown h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.onyx-markdown blockquote {
+  border-inline-start: 2px solid #52525b;
+  padding-inline-start: 0.875rem;
+  margin-top: 0.65rem;
+  margin-bottom: 0.65rem;
+  opacity: 0.85;
+}
+
+.onyx-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.onyx-markdown th,
+.onyx-markdown td {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.45rem 0.65rem;
+  text-align: start;
+}
+
+@keyframes cat-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.cat-logo-spin {
+  animation: cat-logo-spin 11s linear infinite;
+}
+
+@keyframes black-orb-swirl {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.06);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes black-orb-swirl-reverse {
+  0% {
+    transform: rotate(360deg) scale(1.04);
+  }
+  50% {
+    transform: rotate(180deg) scale(0.96);
+  }
+  100% {
+    transform: rotate(0deg) scale(1.04);
+  }
+}
+
+.black-orb-swirl {
+  animation: black-orb-swirl 10s linear infinite;
+}
+
+.black-orb-swirl-slow {
+  animation: black-orb-swirl-reverse 16s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

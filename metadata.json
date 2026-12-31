@@ -1,0 +1,6 @@
+{
+  "name": "Cat Ai",
+  "description": "منصة تعريفية ومحادثة ذكاء اصطناعي متقدمة لنموذج Cat Ai مع محادثة صوتية حية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
